@@ -1,0 +1,48 @@
+.student-card{
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.7);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-card:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.student-card h3{
+    color: #512da8;
+}
+
+.actions{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.edit-btn, .delete-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  transition: background 0.2s;
+}
+
+.edit-btn {
+    background: #2196f3;
+}
+
+.edit-btn:hover{
+    background: #1976d2;
+}
+
+.delete-btn{
+    background: #f44336;
+}
+
+.delete-btn:hover{
+    background: #d32f2f;
+}

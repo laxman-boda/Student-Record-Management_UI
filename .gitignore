@@ -1,0 +1,20 @@
+# Ignore IDE folders
+.vscode/
+.idea/
+
+# Ignore system paths
+C:\Users\lenovo\.jdks/
+*.dll
+*.exe
+*.class
+*.jar
+*.log
+
+# Ignore build folders
+build/
+dist/
+out/
+target/
+
+# Ignore dependencies
+node_modules/

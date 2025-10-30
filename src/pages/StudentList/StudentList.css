@@ -1,0 +1,49 @@
+.student-list{
+    padding: 30px;
+    background-color: #f9fafc;
+    min-height: 100vh;
+}
+
+.student-list h2{
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.search-bar input{
+    padding: 10px 14px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-bar input:focus{
+    border-color: #673ab7;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.pagination{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination button{
+    background: #673ab7;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 0 6px;
+    transition: background 0.2s;
+}
+
+.pagination button:hover{
+    background: #512da8;
+}
